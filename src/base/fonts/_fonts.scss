@@ -47,6 +47,15 @@
 }
 
 @font-face {
+	font-family: 'HK Grotesk Semibold Italic';
+	font-style: normal;
+	font-weight: normal;
+	src:
+		url('https://static.internetstiftelsen.se/internetstiftelsen/fonts/hkgrotesk-semibolditalic-webfont.woff2') format('woff2');
+	font-display: swap;
+}
+
+@font-face {
 	font-family: 'Roboto Mono Regular';
 	font-style: normal;
 	font-weight: normal;

@@ -182,6 +182,13 @@ h4,
 h5,
 h6 {
 	font-weight: normal;
+
+	em,
+	i,
+	dfn {
+		font-family: 'HK Grotesk Semibold Italic';
+		font-style: normal;
+	}
 }
 
 /*
